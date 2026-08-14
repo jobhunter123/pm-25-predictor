@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+datasets/
+
+# Training checkpoints
+checkpoints/
+
+# Training logs
+logs/
+
+# Generated plots
+plot/
+
+# IDE files
+.vscode/
+.idea/
+
+# Log files
+*.log
